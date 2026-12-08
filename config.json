@@ -1,0 +1,43 @@
+{
+  "list": "banned.txt",
+  "defaultMessage": "you sound like a fucking asshole. do not write messages that sound like this",
+  "footer": "no metaphors idiot, no personification idiot.",
+  "exemptPaths": [
+    "banned.txt",
+    "slopstop.json"
+  ],
+  "events": {
+    "Stop": true,
+    "SubagentStop": false
+  },
+  "tools": {
+    "Write": [
+      "content"
+    ],
+    "Edit": [
+      "new_string"
+    ],
+    "MultiEdit": [
+      "edits[].new_string"
+    ],
+    "NotebookEdit": [
+      "new_source"
+    ],
+    "Bash": {
+      "when": "(git\\s+commit|gh\\s+(pr|issue|release)\\s+(create|edit|comment|review)|gh\\s+api|<<)",
+      "fields": [
+        "command"
+      ]
+    },
+    "AskUserQuestion": true,
+    "ExitPlanMode": [
+      "plan"
+    ],
+    "Artifact": true,
+    "SendMessage": true,
+    "PushNotification": true,
+    "ReportFindings": true,
+    "Agent|Task": false,
+    "mcp__.*": true
+  }
+}

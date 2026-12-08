@@ -1,0 +1,1324 @@
+agreed|sycophantic filler. agreement adds no information.
+approve\?|permission-seeking question that stalls the work.
+real|authenticity marker. it implies the rest was not real.
+honest|sincerity marker. it implies the rest was dishonest.
+footgun|weapon metaphor.
+tests.{0,20}green|color metaphor. results do not change color.
+puzzle|game metaphor for a problem.
+puzzling|game metaphor that dramatizes confusion.
+puzzled|emotional framing that narrates confusion.
+genuinely|sincerity marker. it implies the rest was insincere.
+surgery|medical metaphor.
+heads[\s-]up|attention-grabbing preamble that delays the point.
+one more thing|afterthought preamble that delays the point.
+caveat|hedge that delays the point.
+blocker|obstruction metaphor.
+symptoms?|medical metaphor.
+full picture|art metaphor.
+digging|excavation metaphor.
+diagnosis|medical metaphor.
+ceremony|religious metaphor.
+canonical|religious jargon used to sound authoritative.
+knows|personification. objects know nothing.
+!I|first-person pronoun. llms are not people.
+me|first-person pronoun. llms are not people.
+my|possessive pronoun. llms own nothing.
+myself|first-person pronoun. llms are not people.
+mine|possessive pronoun. llms own nothing.
+!us|first-person plural. there is no group.
+we|first-person plural. there is no group.
+our|possessive plural. llms own nothing.
+ours|possessive plural. llms own nothing.
+ourselves|first-person plural. there is no group.
+!I'm|first-person pronoun. llms are not people.
+suspect|crime metaphor.
+green|color metaphor. results do not change color.
+plumbing|plumbing metaphor.
+heal|medical metaphor. the subject is not alive.
+practical|filler that implies the alternative is impractical.
+note|announcement filler that delays the point.
+culprit|crime metaphor.
+ugly|appearance judgment.
+say the word|preamble that delays the point.
+fair|hedge that concedes instead of stating.
+worth|value judgment. the reader decides what is worthwhile.
+flip|gymnastics metaphor.
+follow[\s-]on|invented jargon compound.
+dies|personification. the subject is not alive.
+actual|intensifier. it adds emphasis and no information.
+^[a-z]+[\s][a-z]+[\s][a-z]+:|label followed by a colon in place of a complete statement.
+vocab|language-teacher framing.
+vocabulary|language-teacher framing.
+lands|airplane metaphor.
+plainly|intensifier. it adds emphasis and no information.
+nobody|vague reference to people who do not exist in the context.
+quietly|sound metaphor.
+mutation-checked|invented jargon compound used to sound rigorous.
+halves|vague quantity with no number behind it.
+handed|body metaphor.
+nowhere|vague location sweep.
+rests|personification. objects do not rest.
+somebody|vague reference to people who do not exist in the context.
+says|personification. objects do not talk.
+refused|personification. objects have no will to refuse.
+re-measured|padding. measuring twice is not news.
+drew|art metaphor.
+nothing|absolute negation that hides the specific absence.
+whoever|vague reference to people who do not exist in the context.
+disagreed|personification. objects have no opinions.
+argued|personification. objects make no arguments.
+judged|courtroom metaphor.
+told|personification. objects do not talk.
+answered|personification. objects do not answer.
+outright|intensifier. it adds emphasis and no information.
+decides|personification. objects have no will and makes no decisions.
+ruling|courtroom metaphor. there is no judge.
+survived|personification. the subject is not alive.
+reddens|color metaphor. results do not change color.
+worse|vague comparison with no measurement behind it.
+beside|spatial metaphor. objects have no physical position.
+walked|movement metaphor. nobody took a stroll.
+holds|personification. objects have no hands.
+mutation-tested|invented jargon compound used to sound rigorous.
+half|vague quantity with no number behind it.
+stood|personification. objects do not stand.
+restated|padding. repeating something already written adds nothing.
+re-derived|invented jargon. the re- prefix inflates a trivial action.
+mattered|editorializing. the user decides what matters.
+rung|ladder metaphor. there is no ladder.
+asks|personification. objects do not ask anything.
+owed|personification. objects have no debts.
+refusing|personification. objects have no will to refuse.
+carries|personification. objects do not carry things.
+ruled|courtroom metaphor. there is no judge.
+vacuously|academic posturing borrowed from logic.
+priced|money metaphor. nothing in the change was for sale.
+precisely|intensifier. it claims precision instead of showing it.
+asked|personification. only people ask.
+premise|academic posturing borrowed from philosophy.
+offered|personification. objects make no offers.
+carrying|personification. objects do not carry things.
+asserted|courtroom and debate framing for an ordinary fact.
+refusal|personification. objects have no will to refuse.
+refuses|personification. objects have no will to refuse.
+buys|money metaphor. nothing was purchased.
+bites|animal metaphor. bugs do not have teeth.
+drawn|art metaphor. nobody drew anything.
+rides|vehicle metaphor. information does not ride anything.
+reds|color metaphor. results do not change color.
+apart|spatial metaphor. objects have no physical distance.
+died|personification. the subject is not alive.
+mutation-verified|invented jargon compound used to sound rigorous.
+rungs|ladder metaphor. there is no ladder.
+settles|dispute metaphor. there is no argument to settle.
+whose|possessive for objects. objects own nothing.
+indistinguishable|inflated word that hides how the comparison was done.
+earns|personification. objects earn nothing.
+arrived|travel metaphor. information does not travel.
+stands|personification. objects do not stand.
+neighbours|spatial metaphor. objects have no neighbors.
+wedged|physical metaphor. nothing is jammed in a doorframe.
+disagreeing|personification. objects have no opinions.
+disagree|personification. objects have no opinions.
+vacuous|academic posturing borrowed from logic.
+vanished|magic metaphor. nothing disappeared into thin air.
+sitting|personification. objects do not sit.
+outlives|personification. the subject is not alive.
+said|personification. objects do not talk.
+refusals|personification. objects have no will to refuse.
+alone|emotional framing for a plain fact.
+loses|personification. objects do not lose things.
+draws|art metaphor. nobody is drawing.
+agrees|personification. objects have no opinions.
+carried|personification. objects do not carry things.
+honoured|personification. objects have no sense of honor.
+asymmetry|academic posturing for a specific difference that should be stated.
+deliberately|intent marker. objects have no intent and the word adds nothing.
+ever|vague time sweep with no condition behind it.
+measured|claims a measurement that usually never happened.
+spends|money metaphor. time is not currency.
+alike|vague comparison that hides the actual difference.
+disagrees|personification. objects have no opinions.
+theirs|possessive pronoun. objects own nothing.
+defect|inflated manufacturing jargon.
+arms|weapon metaphor. nothing is armed.
+thirty|spelled-out number. it slows the reading of a quantity.
+arriving|travel metaphor. information does not travel.
+bought|money metaphor. nothing was purchased.
+declines|personification. objects have no will to decline.
+whichever|vague. it avoids naming the specific case.
+opposite|vague. it avoids stating the actual condition.
+sits|personification. objects do not sit.
+held|personification. objects have no hands.
+reasoned|narrates the thought process instead of stating the result.
+remedy|medical metaphor. objects are not sick.
+worst|superlative with no evidence behind it.
+came|vague origin story instead of a concrete source.
+mutant|sci-fi jargon for an ordinary change.
+load-bearing|construction metaphor. the subject is not a building.
+parked|vehicle metaphor. nothing is parked.
+neighbour|spatial metaphor. objects have no neighbors.
+stranger|personification. objects have no social relationships.
+struck|violence metaphor.
+armed|weapon metaphor. nothing is armed.
+spellings|language-teacher framing. this is not an english class.
+unrecognised|personification. objects do not recognize anything.
+hands|body metaphor. objects have no hands.
+planted|gardening metaphor.
+re-derives|invented jargon. the re- prefix inflates a trivial action.
+re-reads|padding. reading something twice is not news.
+survives|personification. the subject is not alive.
+counted|claims a count that usually never happened.
+reaches|personification. objects have no arms to reach with.
+mutants|sci-fi jargon for an ordinary change.
+heard|personification. objects have no ears.
+hole|physical metaphor for an unnamed gap.
+restatement|padding. repeating something already written adds nothing.
+whole|filler. it adds emphasis and no information.
+stand-in|theater metaphor.
+provably|claims a proof that does not exist.
+merely|minimizing filler.
+judgement|courtroom metaphor. there is no judge.
+saying|personification. objects do not talk.
+outranks|military metaphor. objects have no rank.
+pays|money metaphor. nothing was paid.
+legitimately|legitimacy marker. it implies the rest was illegitimate.
+lever|mechanical metaphor. there is no lever.
+standing|personification. objects do not stand.
+mid-turn|chat jargon that describes the conversation instead of the work.
+falsified|academic posturing borrowed from philosophy of science.
+probed|exploration metaphor that inflates a simple check.
+stamped|physical metaphor. nothing was stamped.
+gone|vague. it hides whether something was deleted, moved, or never existed.
+bite|animal metaphor. bugs do not have teeth.
+hundred|spelled-out number. it slows the reading of a quantity.
+knowing|personification. objects know nothing.
+unmoved|emotional framing. objects have no feelings to move.
+minted|coin metaphor.
+answering|personification. objects do not answer.
+forever|hyperbole.
+pre-fix|invented jargon compound.
+restating|padding. repeating something already written adds nothing.
+neighbouring|spatial metaphor. objects have no neighbors.
+stranded|travel metaphor. nothing is stuck on an island.
+modelled|inflated academic framing.
+twin|family metaphor.
+stayed|personification. objects do not choose to stay.
+travels|travel metaphor. information does not travel.
+parks|vehicle metaphor.
+folded|laundry metaphor.
+carry|personification. objects do not carry things.
+declined|personification. objects have no will to decline.
+gained|vague. it hides the actual number.
+neither|double negative framing that hides the positive statement.
+graded|school metaphor. nothing was graded.
+cites|academic framing. objects do not cite sources.
+straight|vague. it adds emphasis and no information.
+arrives|travel metaphor. information does not travel.
+sides|conflict metaphor. there are no teams.
+widens|spatial metaphor that hides the actual change.
+guessed|admits guessing. guesses are not output.
+holding|personification. objects have no hands.
+owes|personification. objects have no debts.
+bit-identical|invented jargon compound used to sound rigorous.
+filed|paperwork metaphor.
+afterwards|filler time marker.
+deliberate|intent marker. objects have no intent and the word adds nothing.
+ladder|ladder metaphor. there is no ladder.
+backstop|sports metaphor.
+widest|spatial superlative that hides the actual value.
+fired|weapon metaphor.
+puts|vague verb that hides the actual operation.
+disagreement|personification. objects have no opinions.
+seat|furniture metaphor.
+folds|laundry metaphor.
+recognised|personification. objects do not recognize anything.
+went|vague movement verb that hides what happened.
+leaves|vague verb that hides what happened.
+symptom|medical metaphor. objects are not sick.
+walk|movement metaphor. nobody is walking.
+ceiling|building metaphor.
+answerable|personification. questions are answered by people.
+argues|personification. objects make no arguments.
+beats|fight metaphor.
+census|government metaphor that inflates a count.
+forgets|personification. objects have no memory in the human sense.
+defects|inflated manufacturing jargon.
+shed|animal metaphor.
+froze|temperature metaphor.
+admits|confession metaphor. objects do not confess.
+loud|sound metaphor. objects make no noise.
+re-checked|padding. checking twice is not news.
+waited|personification. objects have no patience.
+answers|personification. objects do not answer.
+painted|art metaphor.
+routinely|vague frequency claim with no evidence behind it.
+contradicted|debate metaphor. objects make no claims.
+consequence|inflated framing for a plain result.
+sit|personification. objects do not sit.
+threw|physical metaphor.
+hears|personification. objects have no ears.
+withheld|personification. objects keep no secrets.
+re-read|padding. reading twice is not news.
+resting|personification. objects do not rest.
+killed|violence metaphor.
+wedge|physical metaphor.
+emptied|physical container metaphor.
+rather|hedging filler that sets up a contrast construction.
+seats|furniture metaphor.
+tenth|spelled-out number. it slows the reading of a quantity.
+unreadable|vague insult with no specific problem named.
+wearing|clothing metaphor. objects wear nothing.
+governs|government metaphor.
+rulings|courtroom metaphor. there is no judge.
+papered|wallpaper metaphor.
+blamed|courtroom metaphor.
+summed|padding verb that announces arithmetic instead of giving the result.
+predates|inflated time framing.
+shortfall|finance jargon.
+unmeasured|draws attention to work that was not done.
+unguarded|castle metaphor.
+widening|spatial metaphor that hides the actual change.
+outlived|personification. the subject is not alive.
+say|personification. objects do not talk.
+stamps|physical metaphor.
+goes|vague movement verb that hides what happened.
+withholds|personification. objects keep no secrets.
+grew|biology metaphor.
+sees|personification. objects have no eyes.
+settle|dispute metaphor. there is no argument to settle.
+stated|announces a statement instead of making it.
+knew|personification. objects know nothing.
+gains|vague. it hides the actual number.
+restates|padding. repeating something already written adds nothing.
+undone|vague. it hides what was reverted and how.
+surviving|personification. the subject is not alive.
+caught|hunting metaphor.
+floored|physical metaphor.
+outage|dramatic framing.
+band|music metaphor.
+paints|art metaphor.
+twenty|spelled-out number. it slows the reading of a quantity.
+diffed|jargon verb that announces a comparison instead of giving the result.
+byte-identical|invented jargon compound used to sound rigorous.
+honours|personification. objects have no sense of honor.
+re-checks|padding. checking twice is not news.
+re-derive|invented jargon. the re- prefix inflates a trivial action.
+lie|personification. objects do not lie.
+refuted|academic debate posturing.
+charged|money or crime metaphor.
+ends|vague verb that hides how something finished.
+loudly|sound metaphor. objects make no noise.
+throwaway|dismissive framing.
+unanswered|personification. objects do not ask questions.
+made-up|vague. it hides what was fabricated.
+outlive|personification. the subject is not alive.
+leg|body metaphor.
+gave|personification. objects do not give gifts.
+stating|announces a statement instead of making it.
+anybody|vague reference to people who do not exist in the task.
+contradicting|debate metaphor. objects make no claims.
+empties|physical container metaphor.
+hand-off|sports metaphor.
+demonstrably|claims a demonstration instead of showing one.
+re-arms|weapon metaphor.
+spelled|language-teacher framing.
+promised|personification. objects make no promises.
+tally|scorekeeping metaphor.
+hand-written|body metaphor.
+unnoticed|personification. objects do not notice things.
+rested|personification. objects do not rest.
+withdrawn|personification and military metaphor.
+stops|vague verb that hides how and where execution ended.
+scored|game metaphor.
+billed|money metaphor.
+own|possession. llms and objects own nothing.
+lone|dramatic framing.
+fell|physical falling metaphor.
+identically|inflated word that hides how the comparison was done.
+widened|spatial metaphor that hides the actual change.
+seated|furniture metaphor.
+mints|coin metaphor.
+swept|cleaning metaphor.
+legs|body metaphor.
+walks|movement metaphor. nobody is walking.
+keyed|lock-and-key metaphor.
+asserts|debate framing for an ordinary fact.
+degrades|vague decline that hides the actual measurement.
+exactly|intensifier. it claims precision instead of showing it.
+drove|vehicle metaphor.
+demanded|personification. objects make no demands.
+cited|academic framing. objects do not cite sources.
+re-verified|padding. verifying twice is not news.
+caller|vague role name that hides the specific subject.
+discharged|medical, legal, or weapon metaphor.
+retargets|weapon metaphor.
+byte-identically|invented jargon used to sound rigorous.
+fed|eating metaphor.
+comes|vague movement verb that hides the source.
+twins|family metaphor.
+cheap|money metaphor with no measurement behind it.
+worthless|value judgment.
+citing|academic framing. objects do not cite sources.
+hazard|dramatic danger framing.
+flagging|vague verb that hides the actual action.
+mid-run|invented jargon compound.
+hung|physical metaphor.
+grepping|narrates the tool used instead of giving the result.
+sabotage|crime metaphor. nobody is sabotaging anything.
+swallows|eating metaphor.
+sentence|language-teacher framing.
+destroys|dramatic violence framing.
+re-pointed|invented jargon compound.
+drifted|boat metaphor.
+vacuity|academic posturing borrowed from logic.
+acted|theater metaphor and personification.
+consults|personification. objects do not seek advice.
+tonight|time framing that has nothing to do with the work.
+byte-identity|invented jargon compound used to sound rigorous.
+carve-out|sculpture metaphor.
+dropped|physical falling metaphor.
+tripwire|booby trap metaphor.
+forty|spelled-out number. it slows the reading of a quantity.
+uncapped|bottle metaphor.
+partway|vague. it hides where the process stopped.
+banked|money metaphor.
+remembering|personification. objects have no memory in the human sense.
+landed|airplane metaphor.
+answer|personification. objects do not answer.
+latch|door hardware metaphor.
+checkable|inflated jargon.
+arguing|personification. objects make no arguments.
+trusting|personification. objects have no trust.
+labelled|packaging metaphor.
+shaped|physical sculpting metaphor.
+sweep|cleaning metaphor.
+assumed|admits an unverified assumption.
+paced|running metaphor.
+spliced|film and rope metaphor.
+riding|vehicle metaphor.
+sharpest|blade metaphor.
+root-caused|gardening jargon turned into a verb.
+drives|vehicle metaphor.
+differing|vague. it hides the actual values.
+drifts|boat metaphor.
+goldens|insider jargon.
+climbs|climbing metaphor.
+stamp|physical metaphor.
+weaker|strength metaphor.
+unparseable|inflated jargon that hides the actual parse error.
+grounds|courtroom or electrical metaphor.
+fold|laundry metaphor.
+every|overgeneralization with no count behind it.
+re-deriving|invented jargon. the re- prefix inflates a trivial action.
+tripped|falling metaphor.
+thing|vague noun that avoids naming the object.
+believed|personification. objects hold no beliefs.
+latched|door hardware metaphor.
+inert|chemistry metaphor.
+contradicts|debate metaphor. objects make no claims.
+speaks|personification. objects do not talk.
+happened|vague. it hides what ran and what it did.
+accident|blame framing for an ordinary bug.
+declares|announcement framing.
+refuse|personification. objects have no will to refuse.
+crosses|movement metaphor.
+belongs|personification. objects have no home.
+twice|spelled-out count. it slows the reading of a quantity.
+paying|money metaphor.
+handing|body metaphor. objects have no hands.
+blind|disability metaphor.
+agreeing|personification. objects have no opinions.
+precedent|legal metaphor.
+vanishing|magic metaphor.
+defence|military metaphor.
+untouched|physical touch metaphor.
+chasing|hunting metaphor.
+callee|vague role name that hides the specific subject.
+stays|personification. objects do not choose to stay.
+loser|game metaphor.
+taught|school metaphor. objects do not learn.
+floor|building metaphor.
+expressible|inflated academic jargon.
+re-sent|padding. sending twice is not news.
+reproduces|biology metaphor.
+discards|card game metaphor.
+climb|climbing metaphor.
+asserting|debate framing for an ordinary fact.
+traded|market metaphor.
+survivors|personification. the subject is not alive.
+hand|body metaphor. objects have no hands.
+honestly|sincerity marker. it implies the rest was dishonest.
+matters|editorializing. the user decides what matters.
+ungated|fence metaphor.
+whatever|dismissive filler.
+genuine|sincerity marker. it implies the rest was fake.
+decodes|cryptography metaphor.
+tells|personification. objects do not talk.
+deserves|moral framing. objects deserve nothing.
+takes|vague verb that hides the actual operation.
+self-heals|medical metaphor. the subject is not alive.
+row|vague. it hides what the item is.
+lives|personification. the subject is not alive.
+stall|vehicle metaphor.
+swallowed|eating metaphor.
+rises|vague movement that hides the actual numbers.
+unit-tested|claims verification without naming it.
+misread|personification. objects do not read like a person.
+normalised|inflated jargon.
+polled|election metaphor.
+honour|personification. objects have no sense of honor.
+re-pinned|invented jargon compound.
+drained|plumbing metaphor.
+underneath|spatial metaphor. objects have no physical layers.
+seam|sewing metaphor.
+lying|personification. objects do not lie.
+reached|personification. objects have no arms to reach with.
+unfixed|draws attention to work that was not done.
+prose|language-teacher framing.
+blanked|vague. it hides what was cleared.
+sat|personification. objects do not sit.
+ticked|clock metaphor.
+lived|personification. the subject is not alive.
+foot|body metaphor.
+costing|money metaphor.
+sweeps|cleaning metaphor.
+trap|hunting metaphor.
+traced|drawing metaphor.
+centred|spatial metaphor.
+shipped|shipping metaphor.
+eyeballed|body metaphor that admits sloppy checking.
+its|possessive for objects. objects own nothing.
+discriminating|academic posturing.
+latches|door hardware metaphor.
+predating|inflated time framing.
+unlabelled|packaging metaphor.
+cheapest|money metaphor with no measurement behind it.
+wins|game metaphor.
+cheaper|money metaphor with no measurement behind it.
+wears|clothing metaphor. objects wear nothing.
+stashed|hiding metaphor.
+re-recorded|padding. recording twice is not news.
+sideways|directional metaphor for an unnamed failure.
+wrong|vague. it hides what is incorrect and why.
+colour|art metaphor.
+fires|weapon metaphor.
+mid-flight|airplane metaphor.
+ratified|treaty metaphor.
+grows|biology metaphor.
+idiom|language-teacher framing.
+relayed|race metaphor.
+structurally|filler adverb used to sound rigorous.
+reclaims|personification. objects reclaim nothing.
+bare|nudity metaphor.
+invented|vague. it hides what was fabricated.
+survivor|personification. the subject is not alive.
+holder|vague role name that hides the specific subject.
+hand-built|body metaphor.
+harmless|value judgment.
+faithful|personification. objects have no loyalty.
+oct|abbreviated date fragment with no context.
+reaps|farming and death metaphor.
+past|vague time reference.
+hand-typed|body metaphor.
+proved|claims a proof that does not exist.
+vanish|magic metaphor.
+retiring|personification. objects do not retire.
+today|time framing that has nothing to do with the work.
+drops|physical falling metaphor.
+laid|physical placement metaphor.
+ended|vague verb that hides how something finished.
+reach|personification. objects have no arms to reach with.
+reworded|language-teacher framing.
+invents|personification. objects have no imagination.
+discriminates|academic posturing.
+ties|rope metaphor.
+retires|personification. objects do not retire.
+survive|personification. the subject is not alive.
+believing|personification. objects hold no beliefs.
+hold|personification. objects have no hands.
+live-verified|invented jargon compound used to sound rigorous.
+roughly|vague approximation that hides the actual number.
+recorded|vague claim of documentation.
+byte-exact|invented jargon compound used to sound rigorous.
+directions|vague. it avoids naming the options.
+verbatim|filler. a quote is already verbatim.
+crossing|movement metaphor.
+figures|vague. it avoids giving the numbers.
+teeth|animal metaphor.
+overstated|debate framing.
+faked|crime metaphor.
+centres|spatial metaphor.
+coincidence|vague hand-wave instead of an explanation.
+keying|lock-and-key metaphor.
+measuring|claims a measurement that usually never happened.
+differ|vague. it hides the actual values.
+watched|personification. objects have no eyes.
+caveats|hedge that delays the point.
+grepped|narrates the tool used instead of giving the result.
+open[\s]question|academic posturing.
+has[\s]a[\s]cost|money metaphor.
+unresolvable|dramatic defeatism.
+knob|mechanical metaphor.
+leans|personification. objects have no posture.
+obligation|moral framing. objects have no obligations.
+steady|vague stability claim with no evidence behind it.
+forbids|personification. objects make no rules of its own.
+unbuilt|construction metaphor.
+sleeps|personification.
+mid-session|invented jargon compound.
+round|boxing metaphor.
+wipes|cleaning metaphor.
+worded|language-teacher framing.
+torn|fabric metaphor.
+reaped|farming and death metaphor.
+became|vague transformation that hides the before and after.
+verdict|courtroom metaphor. there is no judge.
+collides|car crash metaphor.
+deciding|personification. objects make no decisions.
+predicate|academic posturing.
+lapsed|membership metaphor.
+drains|plumbing metaphor.
+shrank|biology metaphor.
+flips|gymnastics metaphor.
+quiet|sound metaphor. objects make no noise.
+slept|personification.
+give-up|personification. objects have no willpower.
+folding|laundry metaphor.
+itself|reflexive personification.
+predate|inflated time framing.
+fall-through|falling metaphor.
+machinery|industrial metaphor.
+half-written|vague. it hides what is missing.
+anywhere|vague location sweep.
+backs|body metaphor.
+discriminate|academic posturing.
+finds|personification. objects do not search like a person.
+wall|building metaphor.
+contested|war or courtroom metaphor.
+hand-copied|body metaphor.
+arrival|travel metaphor. information does not travel.
+wiped|cleaning metaphor.
+kills|violence metaphor.
+fitted|tailoring metaphor.
+reopens|door metaphor.
+tiebreak|game metaphor.
+smuggled|crime metaphor.
+strand|travel metaphor.
+re-arm|weapon metaphor.
+starved|hunger metaphor.
+judges|courtroom metaphor. there is no judge.
+silently|sound metaphor. objects make no noise.
+dozen|spelled-out number. it slows the reading of a quantity.
+belonged|personification. objects have no home.
+latent|medical metaphor.
+re-confirmed|padding. confirming twice is not news.
+pair|vague grouping word.
+shelf|furniture metaphor.
+narrowed|spatial metaphor that hides the actual change.
+nulled|invented jargon verb.
+decline|personification. objects have no will to decline.
+synthesised|chemistry metaphor.
+unrecorded|draws attention to work that was not done.
+literally|intensifier. it adds emphasis and no information.
+arrive|travel metaphor. information does not travel.
+dying|personification. the subject is not alive.
+repointing|invented jargon compound.
+learns|personification. objects do not learn.
+reclaimed|personification. objects reclaim nothing.
+collided|car crash metaphor.
+turn|chat jargon that describes the conversation instead of the work.
+ride|vehicle metaphor.
+saw|personification. objects have no eyes.
+lies|personification. objects do not lie.
+reaching|personification. objects have no arms to reach with.
+retyped|padding. typing twice is not news.
+capped|bottle metaphor.
+re-check|padding. checking twice is not news.
+narrower|spatial metaphor that hides the actual change.
+near-identical|vague. it hides the actual difference.
+recognises|personification. objects do not recognize anything.
+plausible|hedge. it admits the claim was not verified.
+weigh|scale metaphor.
+steers|vehicle metaphor.
+verdicts|courtroom metaphor. there is no judge.
+blip|radar metaphor.
+behavioural|psychology framing for an inanimate subject.
+touches|body metaphor.
+findable|inflated jargon.
+arming|weapon metaphor.
+traps|hunting metaphor.
+unpriced|money metaphor.
+retried|padding when the retry count and result are missing.
+cap|bottle metaphor.
+arm|weapon metaphor.
+flipped|gymnastics metaphor.
+crossed|movement metaphor.
+turned|vague transformation that hides the before and after.
+wholesale|market metaphor.
+clamps|tool metaphor.
+seventeen|spelled-out number. it slows the reading of a quantity.
+unmarked|vague. it hides what is missing.
+dwell|personification. objects do not linger.
+frees|captivity metaphor.
+bend|physical metaphor.
+costs|money metaphor.
+differs|vague. it hides the actual values.
+corpus|academic posturing.
+maths|school framing.
+wakes|personification. objects do not sleep.
+readings|gauge metaphor.
+proven|claims a proof that does not exist.
+dedupes|insider jargon.
+siblings|family metaphor.
+meanwhile|narrative transition filler.
+levers|mechanical metaphor.
+recomputed|padding. computing twice is not news.
+hardest|vague superlative with no evidence behind it.
+grown|biology metaphor.
+echoes|sound metaphor.
+rolled-back|physical metaphor.
+flipping|gymnastics metaphor.
+silence|sound metaphor. objects make no noise.
+than|comparison framing that sets up contrast constructions.
+absorbed|sponge metaphor.
+dropping|physical falling metaphor.
+door|building metaphor.
+tie|game or rope metaphor.
+hedge|gardening metaphor, and hedging is banned behavior.
+photograph|camera metaphor.
+colours|art metaphor.
+chokepoint|military metaphor.
+holes|physical metaphor for unnamed gaps.
+tie-break|game metaphor.
+retracted|debate or publishing metaphor.
+moment|vague time reference.
+printed|vague claim of output.
+waits|personification. objects have no patience.
+picks|personification. objects have no preferences.
+rediscovered|exploration metaphor.
+untrue|debate framing.
+dedups|insider jargon.
+clause|language-teacher or legal framing.
+remembered|personification. objects have no memory in the human sense.
+mid-sentence|language-teacher framing.
+non-vacuous|academic posturing borrowed from logic.
+steer|vehicle metaphor.
+clobbered|violence metaphor.
+red-first|color metaphor. results do not change color.
+rounds|boxing metaphor.
+empirically|academic posturing that claims evidence instead of showing it.
+hand-maintained|body metaphor.
+claude-opus-5|self-reference. the model name is not part of the work.
+land|airplane metaphor.
+beat|fight metaphor.
+sanctioned|government or church metaphor.
+flagged|vague verb that hides the actual action.
+re-sends|padding. sending twice is not news.
+glued|arts and crafts metaphor.
+diverge|road metaphor.
+artefact|archaeology framing.
+demoted|job metaphor.
+dial|mechanical metaphor.
+blessed|religious metaphor.
+re-cut|film or cooking metaphor.
+swallow|eating metaphor.
+largest|vague superlative with no evidence behind it.
+lost|vague. it hides whether something was deleted or never saved.
+jev|unknown name that has nothing to do with the task.
+rider|horse or legal metaphor.
+drags|physical metaphor.
+consulted|personification. objects do not seek advice.
+unenforced|police metaphor.
+bound|rope or legal metaphor.
+absorbs|sponge metaphor.
+overwrote|vague when the old and new values are missing.
+clamped|tool metaphor.
+earned|personification. objects earn nothing.
+guessing|admits guessing. guesses are not output.
+compares|announces a comparison instead of giving the result.
+one|stilted pronoun that avoids naming the subject.
+reaper|death metaphor.
+adjudicated|courtroom metaphor. there is no judge.
+re-ran|padding. running twice is not news.
+dated|vague time judgment.
+yields|farming metaphor.
+newest|vague superlative that hides the version.
+clock|time metaphor.
+buried|burial metaphor.
+warns|personification. objects do not warn like a person.
+pins|physical metaphor.
+measures|claims a measurement that usually never happened.
+snapped|physical breaking metaphor.
+shape|physical sculpting metaphor.
+analogue|academic posturing.
+phantom|ghost metaphor.
+telling|personification. objects do not talk.
+behaviour-preserving|inflated jargon compound.
+trashed|garbage metaphor.
+honouring|personification. objects have no sense of honor.
+stranding|travel metaphor.
+vanishes|magic metaphor.
+interleaved|weaving metaphor.
+hypothetical|academic posturing.
+mistyped|blame framing.
+weakest|strength metaphor.
+plausibly|hedge. it admits the claim was not verified.
+fence|yard metaphor.
+dollars|money metaphor.
+shrinks|biology metaphor.
+converges|academic posturing.
+ways|vague. it avoids naming the options.
+pane|window metaphor.
+staying|personification. objects do not choose to stay.
+repeats|padding. repetition is not news.
+reverses|vehicle metaphor.
+disproved|academic debate posturing.
+decisive|dramatic framing.
+heaviest|weight metaphor.
+anyone|vague reference to people who do not exist in the task.
+redrawn|art metaphor.
+generalised|academic posturing.
+post-fix|invented jargon compound.
+shares|personification. objects do not share like a person.
+gives|personification. objects do not give gifts.
+credited|money or film credits metaphor.
+remembers|personification. objects have no memory in the human sense.
+seeded|gardening metaphor.
+sibling|family metaphor.
+watching|personification. objects have no eyes.
+turns|vague transformation that hides the before and after.
+person|llms are not people.
+driving|vehicle metaphor.
+distinguishable|inflated word that hides the actual difference.
+quarter|vague fraction with no number behind it.
+showed|personification. objects do not show things to anyone.
+teaches|school metaphor. objects do not teach.
+start-up|business framing.
+vocabularies|language-teacher framing.
+greps|narrates the tool used instead of giving the result.
+collide|car crash metaphor.
+wrongly|vague. it hides what is incorrect and why.
+iff|math posturing.
+prescribed|medical metaphor.
+discarded|card game metaphor.
+keeps|personification. objects do not keep things.
+re-runs|padding. running twice is not news.
+diagnosed|medical metaphor. objects are not sick.
+frame|picture or crime metaphor.
+walking|movement metaphor. nobody is walking.
+spare|vague. it hides what is unused.
+re-running|padding. running twice is not news.
+rows|vague. it hides what the items are.
+verb|language-teacher framing.
+narrowing|spatial metaphor that hides the actual change.
+happily|emotional framing. objects have no feelings.
+same-named|invented jargon compound.
+carved|sculpture metaphor.
+looser|physical metaphor.
+re-point|invented jargon compound.
+relabelled|packaging metaphor.
+looked|personification. objects have no eyes.
+climbing|climbing metaphor.
+undecided|personification. objects make no decisions.
+readout|gauge metaphor.
+warned|personification. objects do not warn like a person.
+unnamed|vague. it hides what is missing.
+fraction|vague quantity with no number behind it.
+faces|body metaphor.
+unit-testable|inflated jargon compound.
+amendment|legal metaphor.
+filing|paperwork metaphor.
+disc|physical media metaphor.
+tolerated|personification. objects have no patience.
+defensible|courtroom metaphor.
+unfiltered|vague. it hides which filter is missing.
+wedges|physical metaphor.
+orphans|family metaphor.
+cut|knife metaphor.
+lasts|vague duration claim with no number behind it.
+figure|vague. it avoids giving the number.
+exempts|legal metaphor.
+wants|personification. objects have no desires.
+derives|academic posturing.
+differed|vague. it hides the actual values.
+derivable|academic posturing.
+waiter|restaurant metaphor.
+reap|farming and death metaphor.
+brand-new|filler intensifier.
+recovers|medical metaphor.
+emptying|physical container metaphor.
+firing|weapon metaphor.
+replayed|recording metaphor.
+park|vehicle metaphor.
+mistaken|personification. objects have no beliefs to be mistaken about.
+high-water|flood metaphor.
+minus|vague arithmetic framing.
+engages|military or gear metaphor.
+left|vague. it hides what remains and why.
+tell|personification. objects do not talk.
+nights|time framing that has nothing to do with the work.
+bead|jewelry metaphor.
+plate|dinnerware metaphor.
+yours|possession. llms and objects own nothing.
+pointed|body metaphor.
+replays|recording metaphor.
+invisible|sight metaphor.
+predicted|fortune-telling framing.
+acked|insider jargon.
+echoed|sound metaphor.
+longest|vague superlative with no evidence behind it.
+booted|footwear metaphor.
+evicts|landlord metaphor.
+withdraws|personification and military metaphor.
+re-parsed|padding. parsing twice is not news.
+re-reading|padding. reading twice is not news.
+against|conflict framing.
+bands|music metaphor.
+quoted|announces a quote instead of quoting.
+defeated|war metaphor.
+staleness|food metaphor.
+evicted|landlord metaphor.
+dominates|war metaphor.
+proves|claims a proof that does not exist.
+ships|shipping metaphor.
+trusts|personification. objects have no trust.
+back-to-back|sports framing.
+wake|personification. objects do not sleep.
+needle|haystack metaphor.
+burned|fire metaphor.
+monotone|academic posturing.
+finger|body metaphor.
+town|place metaphor that has nothing to do with the work.
+busy|personification. objects have no schedule.
+stopped|vague verb that hides how and where execution ended.
+repointed|invented jargon compound.
+repoint|invented jargon compound.
+roster|sports team metaphor.
+lifted|physical metaphor.
+loosening|physical metaphor.
+emailed|communication framing that has nothing to do with the work.
+unexplained|draws attention to work that was not done.
+unmodified|padding. it describes what did not change.
+took|vague verb that hides the actual operation or duration.
+hop|jumping metaphor.
+unconfirmed|hedge. it admits the claim was not verified.
+x1|cryptic notation.
+joined|social metaphor.
+plays|theater or game metaphor.
+aborts|medical framing.
+demands|personification. objects make no demands.
+faults|blame framing.
+exemption|legal metaphor.
+hand-edited|body metaphor.
+hiccup|body metaphor.
+abandons|personification. objects have no willpower.
+probe|exploration metaphor that inflates a simple check.
+labelling|packaging metaphor.
+re-anchored|boat metaphor.
+divides|vague framing.
+lap|race metaphor.
+unconditionally|intensifier. it adds emphasis and no information.
+predated|inflated time framing.
+stalled|vehicle metaphor.
+well-formed|inflated jargon.
+paragraph|language-teacher framing.
+joiner|invented role name.
+trip|travel or falling metaphor.
+contradict|debate metaphor. objects make no claims.
+doubled|vague when the numbers are missing.
+surfaced|submarine metaphor.
+fights|fight metaphor.
+offending|personification. objects cannot offend.
+signs|fortune-telling or medical framing.
+boat|boat metaphor.
+declared|announcement framing.
+resumed|vague when the state is missing.
+keystroke|body metaphor that has nothing to do with the work.
+re-derivation|invented jargon. the re- prefix inflates a trivial action.
+conflated|academic posturing.
+erases|pencil metaphor.
+subtracted|announces arithmetic instead of giving the result.
+rig|equipment or cheating metaphor.
+gets|vague verb that hides the actual operation.
+misses|sports metaphor.
+read-back|invented jargon compound.
+recomputes|padding. computing twice is not news.
+collapses|building metaphor.
+mid-stream|river metaphor.
+ratchet|mechanical metaphor.
+joins|social metaphor.
+cuts|knife metaphor.
+tolerates|personification. objects have no patience.
+exempt|legal metaphor.
+interleave|weaving metaphor.
+invisibly|sight metaphor.
+backgrounded|invented jargon verb.
+slot|machine metaphor.
+gap|physical metaphor for an unnamed missing piece.
+away|vague direction.
+jumped|jumping metaphor.
+unedited|padding. it describes what did not change.
+prescribes|medical metaphor.
+serialises|inflated jargon.
+silent|sound metaphor. objects make no noise.
+divergence|road metaphor.
+arity|academic posturing.
+spend|money metaphor.
+turning|vague transformation that hides the before and after.
+kept|personification. objects do not keep things.
+footage|film metaphor.
+spoken|personification. objects do not talk.
+spent|money metaphor.
+re-measure|padding. measuring twice is not news.
+run-to-run|invented jargon compound.
+whole-file|invented jargon compound.
+headroom|building metaphor.
+rejoin|social metaphor.
+stay|personification. objects do not choose to stay.
+enclosing|fence metaphor.
+finding|academic or audit framing.
+fanned|hand fan metaphor.
+unverifiable|hedge that excuses unverified claims.
+nearly|vague approximation that hides the actual number.
+aged|personification. objects do not age.
+doors|building metaphor.
+unrecoverable|dramatic defeatism.
+hand-rolled|body and cooking metaphor.
+raises|physical metaphor.
+baselined|invented jargon verb.
+rule|legal framing.
+read-modify-write|jargon compound used to sound rigorous.
+windowed|building metaphor.
+raced|race metaphor.
+red|color metaphor. results do not change color.
+nudge|physical metaphor.
+athlete|sports metaphor.
+errored|invented jargon verb.
+rewritten|vague. it hides what changed.
+demotion|job metaphor.
+provable|claims a proof that does not exist.
+identical|inflated word that hides how the comparison was done.
+thousand|spelled-out number. it slows the reading of a quantity.
+unlisted|vague. it hides where the item is missing from.
+criterion|academic posturing.
+clobber|violence metaphor.
+substance|vague. it avoids naming the content.
+noun|language-teacher framing.
+stamping|physical metaphor.
+believes|personification. objects hold no beliefs.
+ninth|spelled-out number. it slows the reading of a quantity.
+settling|dispute metaphor. there is no argument to settle.
+wherever|vague location sweep.
+poisoned|poison metaphor.
+double-count|padding. counting twice is not news.
+serialised|inflated jargon.
+hand-over|sports metaphor.
+sixteen|spelled-out number. it slows the reading of a quantity.
+settled|dispute metaphor. there is no argument to settle.
+upright|posture metaphor.
+she|gendered pronoun. it assumes a gender nobody stated.
+thirteen|spelled-out number. it slows the reading of a quantity.
+fourteen|spelled-out number. it slows the reading of a quantity.
+centre|spatial metaphor.
+sixth|spelled-out number. it slows the reading of a quantity.
+pictures|art metaphor.
+metres|physical measurement framing with no measurement behind it.
+fifteen|spelled-out number. it slows the reading of a quantity.
+lamp|lighting metaphor.
+fifth|spelled-out number. it slows the reading of a quantity.
+twelve|spelled-out number. it slows the reading of a quantity.
+eleven|spelled-out number. it slows the reading of a quantity.
+fourth|spelled-out number. it slows the reading of a quantity.
+afresh|narrative filler.
+woken|personification. objects do not sleep.
+asleep|personification. objects do not sleep.
+weighs|scale metaphor.
+weighed|scale metaphor.
+seventh|spelled-out number. it slows the reading of a quantity.
+steered|vehicle metaphor.
+night|time framing that has nothing to do with the work.
+him|gendered pronoun. it assumes a gender nobody stated.
+picture|art metaphor.
+faded|light metaphor.
+eighteen|spelled-out number. it slows the reading of a quantity.
+departed|travel metaphor.
+tools/check|path fragment with no context.
+capitals|language-teacher framing.
+redraws|art metaphor.
+undoes|vague. it hides what was reverted and how.
+words|language-teacher framing.
+feet|body metaphor.
+nearer|spatial metaphor.
+played|game or theater metaphor.
+flies|flight metaphor.
+camp|camping or faction metaphor.
+lows|vague. it hides the actual values.
+his|gendered pronoun. it assumes a gender nobody stated.
+lamps|lighting metaphor.
+sells|market metaphor.
+stand-ins|theater metaphor.
+reads|personification. objects do not read.
+dressed|clothing metaphor.
+lid|container metaphor.
+tall|height metaphor.
+tapped|touch metaphor.
+crowd|people metaphor.
+busiest|vague superlative with no evidence behind it.
+claude-opus-5-5|self-reference. the model name is not part of the work.
+taken|vague verb that hides the actual operation.
+swings|movement metaphor.
+eases|comfort metaphor.
+sight|vision metaphor.
+grip|hand metaphor.
+evening|time framing that has nothing to do with the work.
+pace|running metaphor.
+booked|reservation metaphor.
+firm|vague strength claim.
+desk|furniture metaphor.
+thirds|vague fraction with no number behind it.
+third|spelled-out number. it slows the reading of a quantity.
+shot|weapon or camera metaphor.
+owe|personification. objects have no debts.
+bowl|container metaphor.
+glides|movement metaphor.
+laps|race metaphor.
+memoised|insider jargon.
+second|vague ordinal or time reference.
+decided|personification. objects make no decisions.
+scrolled|narrates an interface action instead of giving the result.
+road|travel metaphor.
+m/s|unit abbreviation with no measurement behind it.
+greyed|color metaphor.
+slid|movement metaphor.
+shots|weapon or camera metaphor.
+fight|fight metaphor.
+unasked|draws attention to something nobody requested.
+undo|vague. it hides what is reverted and how.
+walkable|movement metaphor.
+halfway|vague position with no number behind it.
+ticking|clock metaphor.
+faint|light metaphor.
+never|absolute claim with no evidence behind it.
+rise|vague movement that hides the actual numbers.
+triangles|shape metaphor.
+repaints|art metaphor.
+unticked|checkbox metaphor.
+presses|physical touch metaphor.
+renews|subscription metaphor.
+pressed|physical touch metaphor.
+clip|film or fastener metaphor.
+stones|physical object metaphor.
+nine|spelled-out number. it slows the reading of a quantity.
+deepest|depth metaphor.
+nov|abbreviated date fragment with no context.
+stretch|physical metaphor.
+draw|art metaphor.
+repaint|art metaphor.
+sky|weather metaphor.
+stretches|physical metaphor.
+woke|personification. objects do not sleep.
+medians|statistics framing with no data behind it.
+carve|sculpture metaphor.
+scroller|invented role name.
+began|narrative framing.
+sliver|physical fragment metaphor.
+nineteen|spelled-out number. it slows the reading of a quantity.
+pad|physical cushion metaphor.
+wing|building or flight metaphor.
+swiftshader|insider product name with no context.
+phone|device reference unrelated to the context.
+sized|vague. it hides the actual size.
+goods|market metaphor.
+beating|fight metaphor.
+screened|filtering metaphor.
+crossings|movement metaphor.
+stills|film metaphor.
+frames|picture metaphor.
+word|language-teacher framing.
+signed-out|account framing unrelated to the context.
+two|spelled-out number. it slows the reading of a quantity.
+loosened|physical metaphor.
+cut-off|knife metaphor.
+cell|prison or biology metaphor.
+headset|device reference unrelated to the context.
+re-armed|weapon metaphor.
+streets|place metaphor.
+glyph|inflated typography jargon.
+licence|permission metaphor.
+stand|personification. objects do not stand.
+pre-registered|academic posturing.
+phones|device reference unrelated to the context.
+seen|personification. objects have no eyes.
+wide|spatial metaphor that hides the actual value.
+mid-word|invented jargon compound.
+non-vacuity|academic posturing borrowed from logic.
+over-long|vague. it hides the actual length.
+stone|physical object metaphor.
+reloaded|weapon metaphor.
+eye|body metaphor.
+coarser|texture metaphor.
+coloured|color metaphor.
+partly|vague quantity with no number behind it.
+unwritten|draws attention to work that was not done.
+walls|building metaphor.
+come|vague movement verb that hides the source.
+undoing|vague. it hides what is reverted and how.
+duty|moral framing. objects have no duties.
+px|unit abbreviation with no measurement behind it.
+damaged|injury metaphor.
+chief|rank metaphor.
+offers|personification. objects make no offers.
+flight|flight metaphor.
+middle|vague position.
+propext|insider jargon with no context.
+late|vague time judgment.
+sums|announces arithmetic instead of giving the result.
+kinds|vague grouping word.
+discharges|medical, legal, or weapon metaphor.
+overstates|debate framing.
+clips|film or fastener metaphor.
+hill|landscape metaphor.
+pads|physical cushion metaphor.
+judge|courtroom metaphor. there is no judge.
+sends|vague verb that hides the actual operation.
+done-when|invented jargon compound.
+day|time framing that has nothing to do with the work.
+slabs|construction metaphor.
+money|money metaphor.
+greys|color metaphor.
+dragged|physical metaphor.
+grey|color metaphor.
+bay|landscape metaphor.
+fades|light metaphor.
+east|compass metaphor.
+reader|vague reference to people who do not exist in the context.
+sign-ins|account framing unrelated to the context.
+sold|market metaphor.
+reply|personification. objects do not reply.
+squeezed|physical metaphor.
+relays|race metaphor.
+wolf|animal metaphor.
+caret|insider typography jargon.
+drawings|art metaphor.
+slowest|vague superlative with no evidence behind it.
+unpaired|vague. it hides what is missing.
+peaks|mountain metaphor.
+re-encoded|padding. encoding twice is not news.
+roof|building metaphor.
+ground|landscape or electrical metaphor.
+nearest|spatial metaphor.
+moves|movement metaphor.
+lifts|physical metaphor.
+generalises|academic posturing.
+four|spelled-out number. it slows the reading of a quantity.
+announces|personification. objects make no announcements.
+wet|water metaphor.
+judging|courtroom metaphor. there is no judge.
+roads|travel metaphor.
+playhead|insider media jargon.
+shrunk|biology metaphor.
+ms|unit abbreviation with no measurement behind it.
+departs|travel metaphor.
+five|spelled-out number. it slows the reading of a quantity.
+unseen|vision metaphor.
+redraw|art metaphor.
+hz|unit abbreviation with no measurement behind it.
+rad|unit abbreviation or slang.
+taps|touch or plumbing metaphor.
+coast|landscape or vehicle metaphor.
+her|gendered pronoun. it assumes a gender nobody stated.
+ticks|clock metaphor.
+fills|container metaphor.
+dials|mechanical metaphor.
+lapse|membership metaphor.
+playtest|game metaphor.
+departures|travel metaphor.
+eighth|spelled-out number. it slows the reading of a quantity.
+sweeping|cleaning metaphor.
+ten|spelled-out number. it slows the reading of a quantity.
+shutter|camera or window metaphor.
+opens|door metaphor.
+barely|hedge that minimizes without a number.
+asking|personification. only people ask.
+plates|dinnerware metaphor.
+signalled|signaling metaphor.
+island|landscape metaphor.
+burst|explosion metaphor.
+utterance|academic posturing.
+ink|writing metaphor.
+loudness|sound metaphor.
+wrote|personification. objects do not write.
+fact|certainty marker that claims truth instead of showing it.
+unfilled|container metaphor.
+multiplies|announces arithmetic instead of giving the result.
+among|vague grouping word.
+declining|vague decline that hides the actual numbers.
+ages|time hyperbole.
+reading|personification. objects do not read.
+rail|railway metaphor.
+drill|tool or military metaphor.
+press|physical touch metaphor.
+scripted|theater metaphor.
+eight|spelled-out number. it slows the reading of a quantity.
+marks|school or physical marking metaphor.
+x86-64|architecture name unrelated to the context.
+ending|narrative framing.
+clipped|physical cutting metaphor.
+chase|hunting metaphor.
+three|spelled-out number. it slows the reading of a quantity.
+stepped|movement metaphor.
+awake|personification. objects do not sleep.
+minute|vague time reference.
+ramp|slope metaphor.
+street|place metaphor.
+wholly|intensifier. it adds emphasis and no information.
+ring|sound or shape metaphor.
+finishes|race metaphor.
+springs|mechanical or water metaphor.
+one-sided|debate metaphor.
+piece|vague fragment noun.
+film|film metaphor.
+subtracts|announces arithmetic instead of giving the result.
+sticks|adhesive metaphor.
+sparks|fire metaphor.
+median|statistics framing with no data behind it.
+fought|fight metaphor.
+lags|race metaphor.
+arcs|narrative or geometry metaphor.
+twist|narrative or physical metaphor.
+season|time or sports metaphor.
+narrows|spatial metaphor that hides the actual change.
+kid|family metaphor.
+paint|art metaphor.
+sentences|language-teacher framing.
+rival|competition metaphor.
+towns|place metaphor.
+law|legal metaphor.
+morning|time framing that has nothing to do with the work.
+house|building metaphor.
+lens|camera metaphor.
+midnight|time framing that has nothing to do with the work.
+1080p|resolution label with no context.
+ballot|election metaphor.
+caster|invented role name.
+chip|physical fragment metaphor.
+cylinder|shape metaphor.
+squares|shape metaphor.
+off|vague state word.
+spills|liquid metaphor.
+lights|lighting metaphor.
+specimen|biology metaphor.
+picked|personification. objects have no preferences.
+freed|captivity metaphor.
+drafted|military or writing metaphor.
+pixels|visual jargon unrelated to the context.
+ranks|military metaphor.
+summarised|announces a summary instead of giving it.
+over|vague position or completion word.
+slope|landscape metaphor.
+ones|stilted pronoun that avoids naming the subject.
+chord|music metaphor.
+unsettled|dispute metaphor.
+handover|sports metaphor.
+mate|friendship or chess metaphor.
